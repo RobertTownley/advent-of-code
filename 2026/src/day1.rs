@@ -7,7 +7,7 @@ pub fn run() {
     part2();
 }
 
-pub fn part1() {
+fn part1() {
     let text = fs::read_to_string("inputs/day1.txt").expect("Could not read day1.txt");
     let mut counts: HashMap<&str, u32> = HashMap::new();
 
@@ -25,7 +25,7 @@ pub fn part1() {
     println!("Part 1: {}", result);
 }
 
-pub fn part2() {
+fn part2() {
     let text = fs::read_to_string("inputs/day1.txt").expect("Could not read day2.txt");
     let mut counts: HashMap<&str, u32> = HashMap::new();
 
